@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Maison DV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">MAISON DV</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <div class="section">
+    <h2>Contact Us</h2>
+    <p>Email: info@maisondv.com</p>
+    <p>Phone: +233 00 000 0000</p>
+    <p>Location: Accra, Ghana</p>
+    <br>
+    <form id="contact-form" onsubmit="return checkForm()">
+      <label for="name">Name</label>
+      <input type="text" id="name">
+
+      <label for="email">Email</label>
+      <input type="text" id="email">
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5"></textarea>
+
+      <p class="error" id="error"></p>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Maison DV. All rights reserved.</p>
+    <p>Accra, Ghana</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Maison DV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">MAISON DV</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Maison DV</h1>
+    <p>Clothes, sneakers and accessories made for the street.</p>
+    <a href="#shop" class="btn">Shop Now</a>
+  </div>
+
+  <div class="section" id="shop">
+    <h2>Our Products</h2>
+    <div class="filters">
+      <button onclick="showProducts('All')">All</button>
+      <button onclick="showProducts('Clothes')">Clothes</button>
+      <button onclick="showProducts('Sneakers')">Sneakers</button>
+      <button onclick="showProducts('Accessories')">Accessories</button>
+    </div>
+    <div class="product-list" id="product-list"></div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Maison DV. All rights reserved.</p>
+    <p>Accra, Ghana</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
